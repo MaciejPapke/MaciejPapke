@@ -21,10 +21,12 @@ internal tooling for Melhus kommune. Since then I work agent-first: I can build 
 languages by driving models with tests, diffs and review. Fluency and familiarity are not
 the same thing, and I try not to confuse the two.
 
-**Currently building Arc** — a browser-based CAD/BIM studio, and my exploration of what BIM
-software should look like now that LLMs exist. It follows the harness pattern behind modern
-coding agents:
+**Currently building Arc** - a browser-based CAD/BIM studio, and my exploration of what BIM
+software should look like now that LLMs exist. One Three.js scene holds the model, so the plan
+is not a separate drawing pipeline: open an IFC file, cut it with a clip plane, read the plan.
+It follows the harness pattern behind modern coding agents:
 
+- IFC loaded and cut in the browser - the plan is an orthographic section, not a re-export
 - IFC-based checking against Norwegian building regulations (TEK17)
 - an LLM harness where the model plans and deterministic code steers the geometry
 - the editor, the plan view, and the commands underneath them
