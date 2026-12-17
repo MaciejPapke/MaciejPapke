@@ -31,4 +31,4 @@ It follows the harness pattern behind modern coding agents:
 - an LLM harness where the model plans and deterministic code steers the geometry
 - the editor, the plan view, and the commands underneath them
 
-Trondheim, Norway · [LinkedIn](https://www.linkedin.com/in/maciej-papke-2a9757145/)
+Trondheim, Norway · [LinkedIn](https://www.linkedin.com/in/maciej-papke/)
